@@ -9,7 +9,7 @@
 ![alt text](image-three.png)
 
 4. Monitoring CloudWatch: -Membuat alarm CPU > 80% -Status: OK
-![alt text](image-four.png)
+![alt text](image-1.png)
 
 5. Monitoring Elastic IP
 ![alt text](image-five.png)
